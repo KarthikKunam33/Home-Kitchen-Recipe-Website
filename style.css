@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    height:100%;
+    width:100vw;
+    /* background-image: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%); */
+    background-color:azure;
+}
+.navContainer{
+    height:70px;
+    width:100%;
+    background: linear-gradient(90deg, rgb(19 10 4) 0.0%, rgb(59 36 13) 25.0%,
+     rgb(76 68 59) 50.0%, rgb(164 107 44) 75.0%, rgb(245 162 44) 100.0%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+nav{
+    width:100%;
+    padding:100px;
+}
+#navList{
+    padding:20px;
+    list-style:none;
+    font-size:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+#logoname{
+    font-size:40px;
+    font-weight:bolder;
+    font-style:normal;
+    color:aliceblue;
+    text-shadow:10px 15px 7px red;
+}
+a{
+    text-decoration:none;
+    color:blue;
+}
+#navItems{
+    display:flex;
+    gap:25px;
+}
+
+
+.footerBox{
+    width:100%;
+    background: linear-gradient(90deg, rgb(19 10 4) 0.0%, rgb(59 36 13) 25.0%, rgb(76 68 59) 50.0%,
+     rgb(164 107 44) 75.0%, rgb(245 162 44) 100.0%);
+    text-align:center;
+    height:40px;
+}
+.footerBox p{
+    font-size:25px;
+    font-weight:bold;
+    color:white; 
+}
+
+
+.contentBox{
+    width:75%;
+    margin:auto;
+    /* border:1px solid black; */
+    display:flex;
+    flex-direction:column;
+    gap:150px;
+    padding:30px;
+    box-shadow: 4px 4px 30px 4px black;
+}
+.item{
+    display:flex;
+    justify-content:space-around; 
+    align-items:center;
+}
+.leftBox{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+.leftBox h2{
+    font-size:40px;
+    font-weight:bold;
+    color:midnightblue;
+}
+.itemname{
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+    /* font-family: "Century Gothic", "Trebuchet MS", sans-serif; */
+    text-shadow:3px 3px gold,3px 3px darkgreen,3px 3px rgb(240, 23, 23);
+}
+.ing{
+    font-family: "Century Gothic", "Trebuchet MS", sans-serif;
+    font-size:17px;
+}
+.process{
+    font-family: "Century Gothic", "Trebuchet MS", sans-serif;
+    font-size:17px;
+}
+.rightBox{
+    position:relative;
+    overflow:hidden;
+    transition:all 1s linear 0s;
+    box-shadow:1px 3px 45px darkgreen; 
+}
+.rightBox img{
+    transition: all 1s linear 0s;
+}
+.rightBox:hover{
+    transform: scale(1.1);
+}
+.rightBox .overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    height:100%;
+    width:100%;
+    background-color:rgba(47, 45, 45, 0.482);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    transition: all 1s linear 0s;
+}
+.rightBox:hover .overlay{
+    opacity:1;
+}
+.rightBox .overlay span{
+    color:white;
+    font-size:25px;
+}
